@@ -1,0 +1,28 @@
+docker --version
+docker run hello-world
+docker run ubuntu /bin/bash 'echo "regno:1, name:a, dept:cse, mailid 1a@gmail.com, phoneno: 1234567890" '
+docker run ubuntu /bin/bash -c 'echo "regno:1, name:a, dept:cse, mailid 1a@gmail.com, phoneno: 1234567890" '
+docker run -rm ubuntu /bin/bash -c 'echo "regno:1, name:a, dept:cse, mailid 1a@gmail.com, phoneno: 1234567890" '
+docker run -r ubuntu /bin/bash -c 'echo "regno:1, name:a, dept:cse, mailid 1a@gmail.com, phoneno: 1234567890" '
+docker run ubuntu /bin/bash -c 'echo "regno:1, name:a, dept:cse, mailid 1a@gmail.com, phoneno: 1234567890" '
+docker pull alpine
+docker pull ubuntu
+mkdir app
+cd app
+gedit Dockerfile
+type NUL> Dockerfile
+ls
+dir
+notepad Dockerfile
+docker build -t new:v1 .
+docker images
+docker container ps
+docker ps
+docker container ls
+docker cp
+docker cp my-running-container:/app/data.txt /home/user/downloads/
+history
+Get History
+h
+doskey/history
+doskey/history>h.txt
